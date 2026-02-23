@@ -1,0 +1,6 @@
+/.vscode
+/CREATE DATABASE sql_course;.sql
+/postgres.session.sql
+/postgres_import
+/sql_course.session.sql
+/sql_load
